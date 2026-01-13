@@ -1,0 +1,135 @@
+{
+  "semesters": [
+    {
+      "name": "1",
+      "id": "1",
+      "term": "Fall",
+      "courses": [
+        "COP2510",
+        "MAC2311",
+        "ENC1101",
+        "general_2"
+      ],
+      "credits": 13
+    },
+    {
+      "name": "2",
+      "id": "2",
+      "term": "Spring",
+      "courses": [
+        "COP3514",
+        "MAC2312",
+        "PHY2048/2048L",
+        "ENC1102"
+      ],
+      "credits": 14
+    },
+    {
+      "name": "3",
+      "id": "3",
+      "term": "Fall",
+      "courses": [
+        "CDA3103",
+        "COT3100",
+        "PHY2049/2049L",
+        "general_11"
+      ],
+      "credits": 13
+    },
+    {
+      "name": "4",
+      "id": "4",
+      "term": "Spring",
+      "courses": [
+        "COP4530",
+        "CDA3201/3201L",
+        "general_4",
+        "general_5"
+      ],
+      "credits": 14
+    },
+    {
+      "name": "Summer1",
+      "id": "4.5",
+      "term": "Summer",
+      "courses": [
+        "general_1",
+        "general_10",
+        "general_3"
+      ],
+      "credits": 9
+    },
+    {
+      "name": "5",
+      "id": "5",
+      "term": "Fall",
+      "courses": [
+        "CDA4205/4205L",
+        "EGN4450",
+        "general_12",
+        "CSElective_1",
+        "general_6"
+      ],
+      "credits": 15
+    },
+    {
+      "name": "6",
+      "id": "6",
+      "term": "Spring",
+      "courses": [
+        "COT4400",
+        "general_9",
+        "CSElective_2",
+        "CSElective_3",
+        "CSElective_4"
+      ],
+      "credits": 15
+    },
+    {
+      "name": "7",
+      "id": "7",
+      "term": "Fall",
+      "courses": [
+        "COP4600",
+        "CNT4419",
+        "CSElective_5",
+        "general_7"
+      ],
+      "credits": 15
+    },
+    {
+      "name": "8",
+      "id": "8",
+      "term": "Spring",
+      "courses": [
+        "CEN4020",
+        "CIS4250",
+        "CSElective_6",
+        "CSElective_7",
+        "general_8"
+      ],
+      "credits": 12
+    },
+    {
+      "name": "9",
+      "id": "9",
+      "term": "Fall",
+      "courses": [],
+      "credits": 0
+    },
+    {
+      "name": "10",
+      "id": "10",
+      "term": "Spring",
+      "courses": [],
+      "credits": 0
+    },
+    {
+      "name": "11",
+      "id": "11",
+      "term": "Fall",
+      "courses": [],
+      "credits": 0
+    }
+  ]
+}

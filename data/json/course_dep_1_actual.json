@@ -1,0 +1,440 @@
+{
+    "MAC2311": {
+        "dependents": [
+            "MAC2312",
+            "COT3100",
+            "PHY2048/2048L",
+            "COP3514"
+        ],
+        "credits": 4,
+        "label": "MAC 2311 Calculus I",
+        "availability": [
+            "Fall",
+            "Spring",
+            "Summer"
+        ],
+        "difficulty": 4
+    },
+    "MAC2312": {
+        "dependents": [
+            "EGN4450",
+            "general_1"
+        ],
+        "credits": 4,
+        "label": "MAC 2312 Calculus II",
+        "availability": [
+            "Fall",
+            "Spring",
+            "Summer"
+        ],
+        "difficulty": 4
+    },
+    "COT3100": {
+        "dependents": [
+            "COP4530"
+        ],
+        "credits": 3,
+        "label": "COT 3100 Introduction to Discrete Structures",
+        "availability": [
+            "Fall",
+            "Spring",
+            "Summer"
+        ],
+        "difficulty": 4
+    },
+    "EGN4450": {
+        "dependents": [],
+        "credits": 2,
+        "label": "EGN 4450 Introduction to Linear Systems",
+        "availability": [
+            "Fall",
+            "Spring",
+            "Summer"
+        ],
+        "difficulty": 2
+    },
+    "general_1": {
+        "dependents": [],
+        "credits": 3,
+        "label": "EGN 2440 Probability and Statistics with Calculus",
+        "availability": [
+            "Fall",
+            "Spring",
+            "Summer"
+        ],
+        "difficulty": 3
+    },
+    "general_2": {
+        "dependents": [],
+        "credits": 3,
+        "label": "USF GE Natural Science(UGEN) OR St. GE Natural Science(SGEN)",
+        "availability": [
+            "Fall",
+            "Spring",
+            "Summer"
+        ],
+        "difficulty": 3
+    },
+    "general_3": {
+        "dependents": [],
+        "credits": 3,
+        "label": "USF GE Natural Science(UGEN) OR St. GE Natural Science(SGEN)",
+        "availability": [
+            "Fall",
+            "Spring",
+            "Summer"
+        ],
+        "difficulty": 3
+    },
+    "PHY2048/2048L": {
+        "dependents": [
+            "PHY2049/2049L",
+            "CDA3103"
+        ],
+        "credits": 4,
+        "label": "PHY 2048/2048L General Physics I - Calculus Based/ Lab",
+        "availability": [
+            "Fall",
+            "Spring",
+            "Summer"
+        ],
+        "difficulty": 4
+    },
+    "PHY2049/2049L": {
+        "dependents": [],
+        "credits": 4,
+        "label": "PHY 2049/2049L General Physics II - Calculus Based/ Lab",
+        "availability": [
+            "Fall",
+            "Spring",
+            "Summer"
+        ],
+        "difficulty": 4
+    },
+    "COP2510": {
+        "dependents": [
+            "CDA3103",
+            "COP3514"
+        ],
+        "credits": 3,
+        "label": "COP 2510 Programming Concepts",
+        "availability": [
+            "Fall",
+            "Spring"
+        ],
+        "difficulty": 4
+    },
+    "ENC1101": {
+        "dependents": [
+            "ENC1102"
+        ],
+        "credits": 3,
+        "label": "ENC 1101 Composition I",
+        "availability": [
+            "Fall",
+            "Spring",
+            "Summer"
+        ],
+        "difficulty": 2
+    },
+    "ENC1102": {
+        "dependents": [],
+        "credits": 3,
+        "label": "ENC 1102 Composition II",
+        "availability": [
+            "Fall",
+            "Spring",
+            "Summer"
+        ],
+        "difficulty": 2
+    },
+    "CDA3103": {
+        "dependents": [
+            "CDA3201/3201L",
+            "COP4530"
+        ],
+        "credits": 3,
+        "label": "CDA 3103 Computer Organization",
+        "availability": [
+            "Fall",
+            "Spring"
+        ],
+        "difficulty": 4
+    },
+    "COP3514": {
+        "dependents": [
+            "CDA3201/3201L",
+            "COP4530"
+        ],
+        "credits": 3,
+        "label": "COP 3514 Program Design",
+        "availability": [
+            "Fall",
+            "Spring"
+        ],
+        "difficulty": 4
+    },
+    "CDA3201/3201L": {
+        "dependents": [
+            "CDA4205/4205L",
+            "CSElective_4",
+            "CSElective_5",
+            "CSElective_6"
+        ],
+        "credits": 4,
+        "label": "CDA 3201/3201L Computer Logic and Design/ Lab",
+        "availability": [
+            "Fall",
+            "Spring"
+        ],
+        "difficulty": 4
+    },
+    "COP4530": {
+        "dependents": [
+            "COP4600",
+            "CNT4419",
+            "CEN4020",
+            "COT4400",
+            "CSElective_7",
+            "CSElective_1",
+            "CSElective_2",
+            "CSElective_3"
+        ],
+        "credits": 3,
+        "label": "COP 4530 Data Structures",
+        "availability": [
+            "Fall",
+            "Spring"
+        ],
+        "difficulty": 4
+    },
+    "CDA4205/4205L": {
+        "dependents": [],
+        "credits": 4,
+        "label": "CDA 4205/4205L Computer Architecture/ Lab",
+        "availability": [
+            "Fall",
+            "Spring"
+        ],
+        "difficulty": 4
+    },
+    "COP4600": {
+        "dependents": [],
+        "credits": 3,
+        "label": "COP 4600 Operating Systems",
+        "availability": [
+            "Fall",
+            "Spring"
+        ],
+        "difficulty": 4
+    },
+    "CNT4419": {
+        "dependents": [],
+        "credits": 3,
+        "label": "CNT 4419 Secure Coding",
+        "availability": [
+            "Fall",
+            "Spring"
+        ],
+        "difficulty": 4
+    },
+    "CEN4020": {
+        "dependents": [],
+        "credits": 3,
+        "label": "CEN 4020 Software Engineering",
+        "availability": [
+            "Fall",
+            "Spring"
+        ],
+        "difficulty": 4
+    },
+    "COT4400": {
+        "dependents": [],
+        "credits": 3,
+        "label": "COT 4400 Analysis of Algorithms",
+        "availability": [
+            "Fall",
+            "Spring"
+        ],
+        "difficulty": 4
+    },
+    "CIS4250": {
+        "dependents": [],
+        "credits": 3,
+        "label": "CIS 4250 Ethical Issues and Prof Conduct",
+        "availability": [
+            "Fall",
+            "Spring"
+        ],
+        "difficulty": 1
+    },
+    "CSElective_4": {
+        "dependents": [],
+        "credits": 3,
+        "label": "Technical Elective",
+        "availability": [
+            "Fall",
+            "Spring"
+        ],
+        "difficulty": 3
+    },
+    "CSElective_5": {
+        "dependents": [],
+        "credits": 3,
+        "label": "Technical Elective",
+        "availability": [
+            "Fall",
+            "Spring"
+        ],
+        "difficulty": 3
+    },
+    "CSElective_6": {
+        "dependents": [],
+        "credits": 3,
+        "label": "Technical Elective",
+        "availability": [
+            "Fall",
+            "Spring"
+        ],
+        "difficulty": 3
+    },
+    "CSElective_7": {
+        "dependents": [],
+        "credits": 3,
+        "label": "Theory Elective",
+        "availability": [
+            "Fall",
+            "Spring"
+        ],
+        "difficulty": 3
+    },
+    "CSElective_1": {
+        "dependents": [],
+        "credits": 3,
+        "label": "Software Elective",
+        "availability": [
+            "Fall",
+            "Spring"
+        ],
+        "difficulty": 3
+    },
+    "CSElective_2": {
+        "dependents": [],
+        "credits": 3,
+        "label": "Software Elective",
+        "availability": [
+            "Fall",
+            "Spring"
+        ],
+        "difficulty": 3
+    },
+    "CSElective_3": {
+        "dependents": [],
+        "credits": 3,
+        "label": "Software Elective",
+        "availability": [
+            "Fall",
+            "Spring"
+        ],
+        "difficulty": 3
+    },
+    "general_4": {
+        "dependents": [],
+        "credits": 4,
+        "label": "General Elective",
+        "availability": [
+            "Fall",
+            "Spring",
+            "Summer"
+        ],
+        "difficulty": 3
+    },
+    "general_5": {
+        "dependents": [],
+        "credits": 3,
+        "label": "General Elective",
+        "availability": [
+            "Fall",
+            "Spring",
+            "Summer"
+        ],
+        "difficulty": 3
+    },
+    "general_6": {
+        "dependents": [],
+        "credits": 3,
+        "label": "General Elective",
+        "availability": [
+            "Fall",
+            "Spring",
+            "Summer"
+        ],
+        "difficulty": 3
+    },
+    "general_7": {
+        "dependents": [],
+        "credits": 3,
+        "label": "General Elective",
+        "availability": [
+            "Fall",
+            "Spring",
+            "Summer"
+        ],
+        "difficulty": 3
+    },
+    "general_8": {
+        "dependents": [],
+        "credits": 3,
+        "label": "General Elective",
+        "availability": [
+            "Fall",
+            "Spring",
+            "Summer"
+        ],
+        "difficulty": 3
+    },
+    "general_9": {
+        "dependents": [],
+        "credits": 3,
+        "label": "USF GE Social Science (UGES)",
+        "availability": [
+            "Fall",
+            "Spring",
+            "Summer"
+        ],
+        "difficulty": 2
+    },
+    "general_11": {
+        "dependents": [],
+        "credits": 3,
+        "label": "State GE Humanities (SGEH)",
+        "availability": [
+            "Fall",
+            "Spring",
+            "Summer"
+        ],
+        "difficulty": 2
+    },
+    "general_12": {
+        "dependents": [],
+        "credits": 3,
+        "label": "USF GE Humanities (UGEH)",
+        "availability": [
+            "Fall",
+            "Spring",
+            "Summer"
+        ],
+        "difficulty": 2
+    },
+    "general_10": {
+        "dependents": [],
+        "credits": 3,
+        "label": "POS2041 or AMH2010 or AMH2020",
+        "availability": [
+            "Fall",
+            "Spring",
+            "Summer"
+        ],
+        "difficulty": 2
+    }
+}
